@@ -1,6 +1,12 @@
 Kodi Repository Master Changelog
-Generated: 2026-12-02
+Generated: 2026-12-23
 =================================
+
+2026-12-23
+- script.clock.overlay (v1.7.8)
+- repository.doemela (v2.3.3)
+- service.wireguard.manager (v1.6.1)
+- service.wireguard.manager.linux (v1.0.7)
 
 2026-12-02
 - script.clock.overlay (v1.7.8)
