@@ -1,6 +1,11 @@
 ﻿CHANGELOG
 =========
 
+2026-12-28
+ - repository.doemela (v2.3.3)
+ - script.clock.overlay (v1.7.8)
+ - service.wireguard.manager (v1.6.2)
+ - service.wireguard.manager.linux (v1.0.7)
 2026-12-23
  - repository.doemela (v2.3.3)
  - script.clock.overlay (v1.7.8)
